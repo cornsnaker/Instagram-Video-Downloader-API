@@ -32,8 +32,34 @@ This repository houses an API for effortlessly downloading Instagram videos usin
 
 - `/igdl?url=`
 
-# Usage
+## Usage
 
 - `http://localhost:3000/igdl?url=https://www.instagram.com/p/DLHQfPiyucu/`
+
+## Telegram Downloader Bot
+
+This repository also includes a Telegram bot that uses the video downloader API to download videos from Instagram and Facebook and send them to you.
+
+### Setup and Running the Bot
+
+1.  **Set the Telegram Bot Token:**
+
+    You need to get a bot token from the [BotFather](https://t.me/botfather) on Telegram. Once you have the token, set it as an environment variable:
+
+    ```bash
+    export TELEGRAM_BOT_TOKEN="YOUR_TELEGRAM_BOT_TOKEN"
+    ```
+
+    Replace `"YOUR_TELEGRAM_BOT_TOKEN"` with your actual bot token.
+
+2.  **Run the bot:**
+
+    ```bash
+    npm run start:bot
+    ```
+
+3.  **Using the bot:**
+
+    Simply send a message to your bot with a valid Instagram or Facebook video URL, and the bot will send you the downloaded video.
 
 **Note:** Please respect Instagram's terms of service and privacy while using this API. This tool is intended for educational and personal use only.
